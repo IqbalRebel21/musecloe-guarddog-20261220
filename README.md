@@ -1,16 +1,20 @@
 # World's Worst Guard Dog: The Snack Heist
-
 [![make.fun bounty](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
 [![rank](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/IqbalRebel21/musecloe-guarddog-20261220/rank.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
 [![reward](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/IqbalRebel21/musecloe-guarddog-20261220/reward.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
 
-A wordless comedy picture, drawn entirely by code: the world's worst
-guard dog — cap, badge, wagging tail, tongue out, hearts of pure
-approval — proudly holds the ladder steady and waves a cheery ta-da
-while a delighted raccoon, cheeks stuffed and a cookie clamped in its
-teeth, raids the cookie jar on the kitchen counter. A sack of already
-stolen snacks waits at the dog's feet. No text, captions, speech
-bubbles, labels or lettering anywhere: the gag is all faces and poses.
+A single wordless cartoon image, drawn entirely with PIL shapes.
+
+A huge, dopey-proud guard dog — blue guard cap, red collar, gold star
+badge, tongue out, eyes shining up at his partner — happily lifts a
+sneaky raccoon on his front paws so the raccoon can reach deep into
+the open cookie jar on the kitchen counter. The raccoon, bandit mask
+on and striped tail curled, hugs a giant cookie to its chest while
+more cookies fly through the air and crumbs trail down to the floor.
+
+No text, letters, labels, or speech bubbles anywhere: the joke reads
+at thumbnail size from the pose alone — the guard is not guarding the
+house, he is the getaway lift for the snack heist.
 
 ## Run
 
@@ -18,10 +22,5 @@ bubbles, labels or lettering anywhere: the gag is all faces and poses.
 python3 main.py
 ```
 
-Writes `/output/entry.png` (1024×1024 PNG). Requires Pillow. The image
-is rendered at 2× and downscaled for smooth edges, and is fully
-deterministic: every run produces the identical file.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+Writes a 1024x1024 PNG to `/output/entry.png` (well under 1 MiB).
+Requires Pillow.
